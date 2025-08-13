@@ -1,0 +1,15 @@
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}
+input, textarea {
+  padding: 5px;
+}
+button {
+  background: #27ae60;
+  color: white;
+  padding: 8px;
+  border: none;
+}

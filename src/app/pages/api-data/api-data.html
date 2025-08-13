@@ -1,0 +1,7 @@
+<h2>Travel Info - Countries List</h2>
+<div *ngIf="loading">Loading...</div>
+<ul *ngIf="!loading">
+  <li *ngFor="let country of countries">
+    <strong>{{ country.name.common }}</strong> - {{ country.region }}
+  </li>
+</ul>
